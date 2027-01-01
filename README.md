@@ -31,7 +31,7 @@ Pulse Voice translates between 24 languages. The list is in the download, next t
 ## First start
 
 1. Unzip the download, move Pulse Voice to the Applications folder and double-click it.
-2. macOS says it cannot verify the developer, because the app is not signed by Apple yet. Open System Settings → Privacy & Security, scroll down and click Open Anyway.
+2. macOS asks once whether you want to open an app downloaded from the Internet. Click Open. Pulse Voice is signed by Pulse Ministries and notarized by Apple.
 3. The quick start in the download takes you from there to your first service.
 
 ## Privacy
