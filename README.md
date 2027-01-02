@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pulse-ministries/pulse-voice/releases/latest/download/Pulse-Voice-mac-arm64.zip"><b>Download for Mac</b></a><br>
+  <a href="https://github.com/pulse-ministries/pulse-voice/releases/latest/download/Pulse-Voice-mac-arm64.dmg"><b>Download for Mac</b></a><br>
   <sub>Beta. For Macs with Apple Silicon (M1 or newer).</sub>
 </p>
 
@@ -30,9 +30,9 @@ Pulse Voice translates between 24 languages. The list is in the download, next t
 
 ## First start
 
-1. Unzip the download, move Pulse Voice to the Applications folder and double-click it.
+1. Open the download and drag Pulse Voice onto the Applications folder. Open it from there.
 2. macOS asks once whether you want to open an app downloaded from the Internet. Click Open. Pulse Voice is signed by Pulse Ministries and notarized by Apple.
-3. The quick start in the download takes you from there to your first service.
+3. The quick start in Pulse Voice (Settings → Quick start) takes you from there to your first service.
 
 ## Privacy
 
